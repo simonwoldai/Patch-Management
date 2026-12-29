@@ -1,0 +1,6 @@
+hostname,os,role,ring,maintenance_window
+WS-001,Windows 11,Workstation,workstation,Saturday 02:00-04:00
+WS-002,Windows 11,Workstation,workstation,Saturday 02:00-04:00
+WS-003,Ubuntu 22.04,Workstation,workstation,Saturday 02:00-04:00
+SRV-001,Windows Server 2022,Server,server,Sunday 01:00-03:00
+SRV-002,Ubuntu 22.04,Server,server,Sunday 01:00-03:00

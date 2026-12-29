@@ -1,0 +1,11 @@
+hostname,kb_id,title,severity,release_date,status,role,ring,age_days,sla_days,overdue,compliant
+WS-001,KB5034441,Security cumulative update,Critical,2026-12-10,missing,Workstation,workstation,19,7,true,false
+WS-001,KB5034123,Servicing stack update,High,2026-12-18,installed,Workstation,workstation,11,7,false,true
+WS-002,KB5034441,Security cumulative update,Critical,2026-12-10,missing,Workstation,workstation,19,7,true,false
+WS-002,UBU-2026-1201,OpenSSL security update,High,2026-12-20,missing,Workstation,workstation,9,7,true,false
+WS-003,UBU-2026-1105,Kernel security update,High,2026-11-20,missing,Workstation,workstation,39,7,true,false
+WS-003,UBU-2026-1210,Package maintenance update,Medium,2026-12-15,installed,Workstation,workstation,14,30,false,true
+SRV-001,KB5034441,Security cumulative update,Critical,2026-12-10,missing,Server,server,19,7,true,false
+SRV-001,KB5034123,Servicing stack update,High,2026-12-18,missing,Server,server,11,7,true,false
+SRV-002,UBU-2026-1201,OpenSSL security update,High,2026-12-20,installed,Server,server,9,7,false,true
+SRV-002,UBU-2026-1002,Kernel security update,Medium,2026-10-15,missing,Server,server,75,30,true,false
